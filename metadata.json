@@ -1,0 +1,6 @@
+{
+  "name": "ShowTix - Event & Movie Ticket Booking",
+  "description": "Production-grade event ticket booking platform similar to BookMyShow featuring movies, live events, concerts, sports, stream & seat selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
